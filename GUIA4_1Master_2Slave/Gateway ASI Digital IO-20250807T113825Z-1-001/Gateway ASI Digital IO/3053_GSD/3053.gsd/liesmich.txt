@@ -1,0 +1,30 @@
+==========================================================
+Bihl+Wiedemann GmbH
+
+Änderungshistorie der GSD-Dateien für B+W AS-i Gateways
+==========================================================
+
+Wir sind bestrebt unsere Geräte stetig zu verbessern. Kleinere Verbesserungen oder 
+neue Features fließen bei gleichbleibender Artikelnummer in unsere Gateways ein. 
+Bei größeren Änderungen wird eine neue Artikelnummer erzeugt.
+Neuere Geräte einer Artikelnummer sind dabei immer abwärtskompatibel. Manche 
+Änderungen erfordern auch eine neue Version der GSD-Datei. Neuere Geräte arbeiten 
+immer auch mit den älteren GSD-Dateien. Funktionen, die in neueren GSD-Dateien 
+hinzugekommen sind können nur bei den für die GSD passenden Geräten verwendet werden. 
+
+Wenn ein Gerät ein Update bekommt, ändert sich die auf den Seitenaufkleber aufgedruckte 
+Ident.No.. Falls dabei auch eine neue GSD Datei erzeugt wird, wird die ältere Version
+in ein Verzeichnis verschoben, das mit der Ident.No. gekennzeichnet ist. 
+z.B.:
+..\26021746.gsd						-> für aktuelle Geräte
+..\before_ID_15218\26021746.gsd				-> für Geräte mit Ident.No. 
+							   kleiner als 15218
+
+
+===================
+Historie
+===================
+
+Datum: 2014-08-28
+
+- erste Version
